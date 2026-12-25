@@ -38,7 +38,7 @@
     "ip": "^1.1.5",
     "lodash": "^4.17.21",
     "pick-port": "^1.0.1",
-    "systeminformation": "^5.9.3",
+    "systeminformation": "^5.33.16",
     "werift": "0.18.7"
   },
   "devDependencies": {
